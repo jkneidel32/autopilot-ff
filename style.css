@@ -1,0 +1,296 @@
+:root{--bg:#0b1020;--panel:#121a2f;--panel2:#18223d;--line:#24304f;--txt:#e8ecf6;--mut:#8f9bb8;--acc:#4ade80;--acc2:#22d3ee;--warn:#fbbf24;--bad:#f87171;--vio:#a78bfa;--r:14px}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--acc2);text-decoration:none;cursor:pointer}
+.shell{display:grid;grid-template-columns:240px 1fr;min-height:100vh}
+.side{position:sticky;top:0;height:100vh;padding:20px 14px;border-right:1px solid var(--line);background:linear-gradient(180deg,#0e1530,#0b1020);display:flex;flex-direction:column;gap:18px}
+.brand{display:flex;gap:10px;align-items:center;padding:0 6px}.brand .logo{font-size:28px}.brand b{display:block;font-size:17px}.brand small{color:var(--mut);font-size:12px}
+#nav{display:flex;flex-direction:column;gap:4px}#nav a,.tabbar a{color:var(--mut);padding:10px 12px;border-radius:10px;display:flex;gap:10px;align-items:center;font-weight:500}
+#nav a:hover{background:var(--panel)}#nav a.active{background:var(--panel2);color:var(--txt)}
+.side-foot{margin-top:auto;font-size:12px;color:var(--mut);padding:0 6px}
+main{padding:22px 28px 90px;max-width:1180px;width:100%}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:12px}
+.eyebrow{color:var(--mut);font-size:13px;text-transform:uppercase;letter-spacing:.06em}h1{margin:2px 0 0;font-size:26px}
+.btn{border:1px solid var(--line);background:var(--panel2);color:var(--txt);padding:9px 14px;border-radius:10px;font-weight:600;cursor:pointer;font-size:14px;display:inline-flex;gap:8px;align-items:center}
+.btn:hover{filter:brightness(1.15)}.btn.primary{background:linear-gradient(135deg,#22c55e,#06b6d4);border:0;color:#04121a}
+.btn.ok{background:#16a34a22;border-color:#16a34a;color:#86efac}.btn.no{background:transparent;color:var(--mut)}
+.btn:disabled{opacity:.6;cursor:wait}.spin{display:none;width:14px;height:14px;border:2px solid #04121a55;border-top-color:#04121a;border-radius:50%;animation:s 1s linear infinite}.busy .spin{display:inline-block}@keyframes s{to{transform:rotate(360deg)}}
+.demo-banner{font-size:12.5px;color:#cbd5e1;background:#a78bfa14;border:1px dashed #a78bfa55;padding:8px 12px;border-radius:10px;margin-bottom:18px}
+.grid{display:grid;gap:16px}.g2{grid-template-columns:1.6fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.card h3{margin:0 0 12px;font-size:14px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;display:flex;justify-content:space-between;align-items:center}
+.hero{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;background:radial-gradient(120% 140% at 0% 0%,#1d3b5a 0%,#121a2f 55%);}
+.hero .side-t b{font-size:18px;display:block}.hero .pts{font-size:34px;font-weight:800;letter-spacing:-.02em}.hero .rec{color:var(--mut);font-size:13px}
+.hero .vs{text-align:center}.prob{font-size:13px;color:var(--mut)}.bar{height:8px;background:#0b1020;border-radius:99px;overflow:hidden;margin-top:6px;width:160px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--acc2))}
+.right{text-align:right}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.kpi{background:var(--panel2);border-radius:12px;padding:12px}.kpi b{font-size:22px;display:block}.kpi span{color:var(--mut);font-size:12px}
+.sugg{border:1px solid var(--line);background:var(--panel2);border-radius:12px;padding:14px;margin-bottom:12px;transition:.2s}
+.sugg .hd{display:flex;gap:10px;align-items:flex-start}.sugg .ttl{font-weight:700;font-size:15.5px}.sugg .sum{color:#cbd5e1;margin:4px 0 8px}
+.tag{font-size:11px;font-weight:700;padding:3px 8px;border-radius:99px;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+.t-lineup{background:#22d3ee22;color:#67e8f9}.t-waiver{background:#4ade8022;color:#86efac}.t-trade{background:#a78bfa22;color:#c4b5fd}.t-injury{background:#f8717122;color:#fca5a5}.t-weather{background:#fbbf2422;color:#fcd34d}
+.conf{font-size:12px;color:var(--mut)}.pill.need-high{color:var(--acc);border-color:var(--acc)}.pill.need-medium{color:var(--warn)}.pill.hi-total{color:var(--warn)}.hd .pill{margin-left:6px}.delta{margin-left:auto;font-weight:800;color:var(--acc);white-space:nowrap}
+.faces{display:flex;gap:8px;margin:8px 0;flex-wrap:wrap}.face{display:flex;gap:8px;align-items:center;background:#0b1020;border-radius:99px;padding:4px 10px 4px 4px;font-size:13px}
+.face img{width:28px;height:28px;border-radius:50%;object-fit:cover;background:#24304f}.face .arrow{font-weight:800}.in{color:var(--acc)}.out{color:var(--bad)}
+details summary{cursor:pointer;color:var(--mut);font-size:13px}details ul{margin:8px 0 0;padding-left:18px;color:#cbd5e1;font-size:13.5px}details li{margin:3px 0}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}.result{font-size:13px;color:var(--mut)}
+.sugg.approved{border-color:#16a34a66;opacity:.8}.sugg.rejected{opacity:.5}
+.status{font-size:12px;font-weight:700}.status.approved{color:var(--acc)}.status.rejected{color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:14px}th{color:var(--mut);font-weight:600;text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.05em;padding:8px 6px;border-bottom:1px solid var(--line)}
+td{padding:9px 6px;border-bottom:1px solid #1c2642;vertical-align:middle}tr.me td{background:#22d3ee10}
+.pl{display:flex;gap:10px;align-items:center}.pl img{width:34px;height:34px;border-radius:50%;object-fit:cover;background:#24304f}.pl small{display:block;color:var(--mut);font-size:12px}
+.slot{font-weight:800;color:var(--mut);font-size:12px;width:46px}.num{text-align:right;font-variant-numeric:tabular-nums}
+.inj{font-size:11px;font-weight:800;padding:2px 6px;border-radius:6px;margin-left:6px}.inj.Out,.inj.IR,.inj.PUP{background:#f8717133;color:#fca5a5}.inj.Questionable{background:#fbbf2433;color:#fcd34d}.inj.Doubtful{background:#fb923c33;color:#fdba74}.inj.BYE{background:#64748b33;color:#cbd5e1}.inj.TBD{background:#38bdf822;color:#7dd3fc;cursor:help}.inj.OK{background:#34d39922;color:#6ee7b7;cursor:help}
+.feed{display:flex;flex-direction:column;gap:10px}.fitem{display:flex;gap:10px}.fitem .ic{font-size:18px;width:26px;text-align:center}.fitem .tx{font-size:14px}.fitem small{color:var(--mut);display:block;font-size:12px}
+.run{border-left:2px solid var(--line);padding-left:14px;margin-bottom:18px}.run .when{font-weight:700;margin-bottom:8px}.run .when small{color:var(--mut);font-weight:500}
+.pill{display:inline-block;font-size:12px;background:var(--panel2);border:1px solid var(--line);padding:2px 8px;border-radius:99px;color:var(--mut)}
+.mine{color:var(--acc);font-weight:700;font-size:12px}
+.compare td:nth-child(2){color:var(--mut)}.compare td:nth-child(3){color:#d1fae5}.compare td:first-child{font-weight:600}
+.why-hero{background:radial-gradient(100% 140% at 100% 0%,#14532d 0%,#121a2f 60%);padding:24px}.why-hero h2{margin:0 0 6px;font-size:24px}.why-hero p{color:#cbd5e1;margin:0;max-width:720px}
+.empty{color:var(--mut);text-align:center;padding:20px}
+.tabbar{display:none}
+#toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%) translateY(20px);background:#111827;border:1px solid var(--line);padding:10px 16px;border-radius:12px;opacity:0;transition:.25s;pointer-events:none;z-index:9;font-size:14px}
+#toast.show{opacity:1;transform:translateX(-50%)}
+@media (max-width:900px){.shell{grid-template-columns:1fr}.side{display:none}main{padding:16px 14px 96px}.g2,.g3{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}
+.tabbar{display:flex;position:fixed;bottom:0;left:0;right:0;background:#0e1530f2;backdrop-filter:blur(8px);border-top:1px solid var(--line);justify-content:space-around;padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:5}
+.tabbar a{flex-direction:column;gap:2px;font-size:11px;padding:6px 4px}.tabbar a span{font-size:18px}.tabbar a.active{color:var(--txt)}
+.hero{grid-template-columns:1fr 1fr}.hero .vs{grid-column:1/-1;order:3;display:flex;flex-direction:column;align-items:center}.hero .pts{font-size:28px}h1{font-size:22px}
+.btn.primary{white-space:nowrap;padding:8px 10px}.btn.primary .lbl{font-size:13px}.hide-sm{display:none}}
+
+.changes{border-color:#f59e0b66;background:#f59e0b0d}.changes ul{margin:4px 0 0;padding-left:4px;list-style:none}.changes li{padding:3px 0;font-size:14px}.changes li.worse{color:#fca5a5}.changes li.better{color:#86efac}
+
+.demo-banner.real{background:#22c55e14;border-color:#22c55e55}
+.demo-banner a{color:#c4b5fd;cursor:pointer;text-decoration:underline}
+.connect{border-color:#a78bfa55}
+.connect form{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.connect input{flex:1;min-width:160px;background:#0b1020;border:1px solid #334155;color:inherit;border-radius:10px;padding:9px 12px;font:inherit}
+.lg-list{margin-top:12px;display:grid;gap:8px}
+.lg-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border:1px solid #1e293b;border-radius:10px}
+.lg-item small{display:block;color:var(--mut)}
+
+.top-actions{display:flex;gap:8px;align-items:center}
+.prac{display:inline-block;margin-left:6px;font-size:11px;font-weight:600;padding:1px 7px;border-radius:99px;border:1px solid var(--line);color:var(--mut);white-space:nowrap}
+.prac.DNP{color:#f87171;border-color:#f8717166}
+.prac.LP{color:#fbbf24;border-color:#fbbf2466}
+.prac.FP{color:#4ade80;border-color:#4ade8066}
+.prac.DNP.rest{color:var(--mut);border-color:var(--line)}
+.prac-line{font-size:12px;color:var(--mut);margin:6px 0 2px}
+.news-note{font-size:12px;color:var(--mut);margin:4px 0 0 44px;line-height:1.35;max-width:640px}
+.news-note.earlier{color:var(--txt);opacity:.9}
+.top-actions .btn{white-space:nowrap}
+@media (max-width:700px){.top-actions{flex-direction:column;align-items:stretch;gap:6px}.top-actions .btn{font-size:12px;padding:6px 10px}}
+.btn.toggle .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--mut);margin-right:6px;vertical-align:middle}
+.btn.toggle.on{border-color:#fbbf24;color:#fbbf24}
+.btn.toggle.on .dot{background:#fbbf24}
+
+.sugg .flip{margin-top:6px;font-size:12.5px;color:var(--mut);font-style:italic}
+.gameday{border-color:#38bdf866;background:#38bdf80d}.gameday ul{margin:4px 0 0;padding-left:4px;list-style:none}.gameday li{padding:3px 0;font-size:14px}.gameday li.act{color:#fcd34d}.gameday li.ok{color:#86efac}
+/* Installed (home-screen) mode: the translucent status bar overlays the page, so keep the header clear of the notch/clock. */
+@media (display-mode:standalone){main{padding-top:calc(16px + env(safe-area-inset-top))}}
+/* #60 (cycle 50): below ~340 px the header buttons and hero cards must shrink/wrap instead of scrolling the page sideways */
+.top{flex-wrap:wrap}.top>div{min-width:0}.hero>*{min-width:0}.hero .side-t b{overflow-wrap:anywhere}.bar{max-width:100%}
+@media (max-width:360px){.top-actions{width:100%}.top-actions .btn{min-width:0;white-space:normal}.hero .pts{font-size:24px}.tabbar a{flex:1 1 0;min-width:0;padding:6px 2px;font-size:10px}.tabbar a span{font-size:16px}.sugg .hd{flex-wrap:wrap}.usn,.tag{max-width:100%;overflow-wrap:anywhere;white-space:normal}}
+html{overflow-x:hidden}
+
+.qbn{color:#f5b942;font-weight:600}
+.usn{font-weight:600;cursor:help}.usn.up{color:#4cc38a}.usn.down{color:#f0766b}
+
+.pracstat{border-color:#a78bfa66;background:#a78bfa0d}.pracstat .conf{font-size:14px}
+/* cycle 107: waiver add kickoff clock */
+.pill.clock-soon{color:var(--warn);border-color:var(--warn);white-space:nowrap}.pill.clock-started{color:var(--mut)}.pill.clock-later{color:var(--mut);white-space:nowrap}
+.act-by{border:1px solid var(--warn);color:var(--warn);background:var(--panel2);border-radius:10px;padding:8px 12px;margin-bottom:10px;font-size:13px}.act-by b{color:inherit}.act-by .nudge{display:block;margin-top:4px;color:var(--mut);font-size:12px}.act-by .nudge-sent{color:var(--acc)}
+.hero .need-line{grid-column:1/-1;order:4;border-top:1px solid #ffffff1f;padding-top:10px;font-size:14px;color:#fde68a} /* cycle 123 */
+.hero .playoff-line{grid-column:1/-1;order:5;border-top:1px solid #ffffff1f;padding-top:10px;font-size:13px;color:#cbd5e1;line-height:1.4} /* cycle 174 */
+.hero .win-if{font-size:12px;color:#86efac;margin-top:4px;line-height:1.3} /* cycle 166 */
+.hero .win-if-go{font-size:12px;padding:3px 10px;margin-left:6px;vertical-align:middle} /* cycle 167 */
+/* cycle 175: playoff schedule */
+.po-line{margin-top:8px;font-size:12.5px;line-height:1.4;color:var(--mut);border-left:3px solid #f59e0b;padding-left:8px}
+.po-sched{display:block;margin-top:2px;font-size:11.5px;color:var(--mut)}
+.po-sched .po-soft{color:#16a34a;font-weight:600}.po-sched .po-tough{color:#dc2626;font-weight:600}
+
+/* cycle 188: practice + source chip on the Injury wire */
+.prac.wire{margin-left:4px;font-weight:600}
+@media (max-width:520px){.prac.wire{display:block;width:fit-content;margin:4px 0 0}}
+@media (max-width:360px){.prac.wire{white-space:normal;max-width:100%}}
+/* cycle 212: suggestion headers carry several status pills on game day; wrap them instead of widening the page */
+@media (max-width:900px){
+ .shell{grid-template-columns:minmax(0,1fr)}
+ .grid{grid-template-columns:minmax(0,1fr)}
+ .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .grid>*,.kpis>*{min-width:0}
+ .sugg .hd{flex-wrap:wrap;gap:6px 8px;align-items:center}
+ .sugg .hd>*{max-width:100%;min-width:0;white-space:normal;overflow-wrap:anywhere}
+ .sugg .hd .pill{margin-left:0}
+ .card h3{flex-wrap:wrap;gap:6px 8px}
+ .card h3>*{max-width:100%}
+ .gameday h3{letter-spacing:.02em;gap:4px 6px}
+ .gameday h3 .pill{padding:2px 6px}
+ .hero{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .actions>*{max-width:100%}
+ .actions .btn{white-space:normal;overflow-wrap:anywhere}
+ .face{max-width:100%;overflow-wrap:anywhere}
+}
+/* cycle 212: on very narrow phones, wide tables scroll inside their card so every column stays reachable */
+@media (max-width:360px){.card>table{display:block;max-width:100%;overflow-x:auto}}
+/* cycle 215: weekly missed inactives checks */
+.missed-checks{padding:12px 16px;border-color:#fbbf2466;background:#fbbf240a;overflow-wrap:anywhere}
+.missed-checks h3{margin-bottom:6px;text-transform:none;letter-spacing:0;color:#fcd34d;flex-wrap:wrap;gap:6px 8px}
+.missed-checks h3 a{font-size:12px;font-weight:400}
+.missed-checks ul{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:8px}
+.missed-checks li{padding:8px 10px;border:1px solid #ffffff14;border-radius:8px;font-size:13px;line-height:1.45;min-width:0}
+.missed-checks li.act{border-color:#fbbf2455}
+.missed-checks details{margin-top:8px;font-size:13px}
+.missed-checks summary{cursor:pointer}
+.missed-next{margin-top:8px;font-size:13px}
+
+/* cycle 218: Season Recap suggestions-by-type table becomes a stacked list on phones */
+.recap-types-list{display:none;list-style:none;margin:0;padding:0}
+.recap-types-list li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
+.recap-types-list li span{color:var(--mut);font-size:13px;overflow-wrap:anywhere}
+.recap-types-list li.total{border-bottom:0}
+@media (max-width:520px){.recap-types-tbl{display:none}.recap-types-list{display:block}}
+
+/* cycle 219: offseason demo replay and collapsed post-season cards */
+.week-replay{border-color:#a78bfa77;overflow-wrap:anywhere}
+.week-replay .replay-head{gap:8px;flex-wrap:wrap}
+.replay-controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.replay-controls label{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#replayWeek{background:var(--panel2);color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:9px 10px;font:inherit;max-width:100%}
+.replay-progress{margin:14px 0 8px;font-weight:600}
+.replay-actions{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.replay-result{margin-top:12px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;display:grid;gap:4px}
+.replay-result.good,.replay-verdict.good{color:#86efac}
+.replay-result.bad,.replay-verdict.bad{color:#fca5a5}
+.replay-list,.season-closed ul{list-style:none;padding:0;margin:10px 0}
+.replay-list li,.season-closed li{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding:9px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.replay-matchup{margin:12px 0 6px}
+.season-closed summary{cursor:pointer;padding:8px 0;line-height:1.5}
+.season-closed li .btn{padding:5px 9px}
+#replayTitle:focus{outline:none}
+.week-replay .kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+
+/* cycle 220: post-season Today */
+.hero-ended{overflow-wrap:anywhere}
+.hero-ended .ended-result{font-size:28px;font-weight:800;margin:4px 0;line-height:1.2}
+.post-season-details summary{cursor:pointer;padding:6px 0;line-height:1.5}
+@media (max-width:520px){.hero-ended .ended-result{font-size:22px}}
+@media (min-width:901px){.post-season-grid{align-items:start}}
+
+/* cycle 221: post-season My Team and Injuries & News */
+.ended-tab-note{line-height:1.5;overflow-wrap:anywhere;color:var(--mut);font-size:14px}
+.ended-tab-note b{color:var(--txt)}
+.ended-tab-actions{display:flex;flex-wrap:wrap;gap:8px}
+.ended-roster .pl{overflow-wrap:anywhere}
+@media (max-width:520px){
+ .ended-roster .slot{width:34px}
+ .ended-roster .pl{gap:7px}
+ .ended-roster .pl img{width:28px;height:28px;flex:none}
+ .ended-roster th,.ended-roster td{padding-left:3px;padding-right:3px}
+ .ended-roster th.num{white-space:normal;letter-spacing:0}
+}
+
+/* cycle 222: post-season League */
+.ended-league .card{overflow-wrap:anywhere;min-width:0}
+.ended-results .num{white-space:nowrap}
+.ended-results th.num{white-space:normal}
+@media (max-width:520px){
+ .ended-league th,.ended-league td{padding-left:4px;padding-right:4px}
+ .ended-league th.num{letter-spacing:0}
+}
+
+/* cycle 223: saved replay progress */
+.replay-storage{margin-top:10px}
+.replay-session{margin-top:12px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;line-height:1.5}
+#replayWeek{min-width:0;width:100%}
+.week-replay .replay-controls label{max-width:100%}
+
+/* cycle 224: post-season Agent Log */
+.ended-agent .card{min-width:0;overflow-wrap:break-word}
+.ended-agent table{width:100%}
+.ended-agent table td:not(:first-child){white-space:nowrap}
+.ended-original-log{margin-top:12px;border-top:1px solid var(--line);padding-top:6px}
+.ended-agent .post-season-details{max-width:100%}
+
+/* cycle 225: completed replay point impact */
+.replay-impact{margin:16px 0;padding:14px;border:1px solid #a78bfa77;border-radius:12px;background:var(--panel2)}
+.replay-impact h4{margin:0 0 10px;font-size:16px}
+.replay-impact-text{margin-top:8px;line-height:1.5}
+.replay-card-impact{margin-top:4px;line-height:1.4}
+.replay-hindsight{margin-top:8px}
+.replay-hindsight summary{cursor:pointer;padding:4px 0;font-weight:600}
+.replay-hindsight ul{margin:8px 0 0;padding-left:20px;line-height:1.6}
+@media (max-width:520px){.replay-impact{padding:10px}}
+
+/* cycle 227: replay overlap notice before and after deciding */
+.replay-overlap{margin-top:12px;padding:10px 12px;border:1px solid #fbbf2488;border-left:3px solid var(--warn);border-radius:10px;background:var(--panel2);line-height:1.5;overflow-wrap:anywhere}
+.replay-overlap>b{color:var(--warn)}
+.replay-overlap ul{margin:6px 0;padding-left:20px}
+
+/* Cycle 231: offseason planner */
+.offseason{scroll-margin-top:16px}
+.offseason-controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.offseason select{max-width:100%;background:var(--panel2);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit;font-size:14px}
+.offseason-core{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:14px;font-size:14px}
+.offseason-core .pill{color:var(--acc);font-size:13px;padding:4px 10px;overflow-wrap:anywhere}
+.offseason .offseason-sub{margin:20px 0 4px;font-size:16px}
+.offseason-needs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0 16px}
+.offseason-need{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px;min-width:0;overflow-wrap:anywhere}
+.offseason-need h4{margin:0 0 8px;font-size:15px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.offseason-need ul,.offseason-watch{list-style:none;padding:0;margin:8px 0 0}
+.offseason-need li,.offseason-watch li{padding:8px 0;border-top:1px solid var(--line);font-size:13px;overflow-wrap:anywhere}
+.offseason-need li:last-child{padding-bottom:0}
+.offseason details[data-post-season]{margin-top:12px}
+.offseason summary{cursor:pointer}
+.offseason-notes{color:var(--warn);margin-top:2px}
+.offseason-warn{color:var(--warn);margin-top:10px}
+.offseason-table .offseason-check{width:32px}
+.offseason-table input{width:18px;height:18px;accent-color:var(--acc);cursor:pointer}
+.offseason-mobile{display:none}
+.offseason-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+.offseason .btn:disabled{opacity:.75}
+@media(max-width:900px){.offseason-needs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+ .offseason-late{display:none}
+ .offseason-mobile{display:block}
+ .offseason-table{font-size:13px}
+ .offseason-table th,.offseason-table td{padding:8px 3px}
+ .offseason-table th{letter-spacing:0;text-transform:none}
+ .offseason-table td{overflow-wrap:anywhere}
+}
+
+.offseason-table td.num{white-space:nowrap;overflow-wrap:normal;padding-left:8px;font-variant-numeric:tabular-nums}
+.offseason-table th.num{white-space:nowrap;padding-left:8px}
+
+/* Cycle 232: practice mock draft */
+.mock-suggestion{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px;margin:12px 0;font-size:14px;overflow-wrap:anywhere}
+.mock-suggestion>div{margin:4px 0 8px}
+.mock-players,.mock-history{list-style:none;padding:0;margin:10px 0 0}
+.mock-players li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:14px}
+.mock-players li>div{min-width:0;overflow-wrap:anywhere}
+.mock-players .btn{flex-shrink:0}
+.mock-risk{color:var(--warn)}
+.mock-history li{padding:6px 0;border-top:1px solid var(--line);font-size:13px;overflow-wrap:anywhere}
+.mock-history .mock-mine{color:var(--acc)}
+.mock-lineup{margin-top:10px}
+#mockDraft{scroll-margin-top:16px}
+
+/* Cycle 233: approved demo season rollover */
+.rollover{overflow-wrap:anywhere}
+.rollover p{margin:10px 0;line-height:1.5}
+.rollover-modes,.rollover-keepers{border:0;padding:0;margin:14px 0 0;min-width:0}
+.rollover fieldset legend{font-weight:650;margin-bottom:8px}
+.rollover-modes{display:grid;gap:8px}
+.rollover-option{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border:1px solid var(--line,rgba(128,128,128,.35));border-radius:10px;cursor:pointer;min-width:0}
+.rollover-option:has(input:checked){border-color:var(--acc)}
+.rollover-option input{margin-top:3px;width:18px;height:18px;accent-color:var(--acc);flex:none}
+.rollover-option small{display:block;color:var(--mut);margin-top:3px}
+.rollover-player-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:8px}
+.rollover-table{width:100%}
+.rollover-sub{margin-top:14px}
+
+/* Cycle 234: automatic offseason watch */
+.offseason-monitor{margin-top:16px;padding:14px;border:1px solid rgba(127,127,127,.3);border-radius:10px;overflow-wrap:anywhere;scroll-margin-top:12px}
+.offseason-monitor h4{margin:0 0 8px}
+.offseason-monitor-list{list-style:none;margin:10px 0;padding:0}
+.offseason-monitor-list li{padding:10px 0;border-bottom:1px solid rgba(127,127,127,.3)}
+.offseason-monitor-list li:last-child{border-bottom:0}
+.offseason-monitor-empty,.offseason-monitor-news{margin-top:10px}
+.offseason-monitor-core{color:var(--warn)}
